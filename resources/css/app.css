@@ -1,0 +1,18 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+body {
+    color: #233044;
+}
+
+.article-card {
+    transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+.article-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0.75rem 1.5rem rgb(35 48 68 / 10%) !important;
+}
+
+.article-content {
+    max-width: 760px;
+}
