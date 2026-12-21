@@ -1,10 +1,12 @@
 <?php
 
-use App\Http\Controllers\BlogController;
+use App\Http\Controllers\ArticleController;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', [BlogController::class, 'home'])->name('home');
-Route::get('/articoli', [BlogController::class, 'index'])->name('articles.index');
-Route::get('/articoli/{id}', [BlogController::class, 'show'])
+Route::get('/', [ArticleController::class, 'home'])->name('homepage');
+
+Route::get('/articoli', [ArticleController::class, 'index'])->name('articoli.index');
+
+Route::get('/articoli/{id}', [ArticleController::class, 'show'])
     ->whereNumber('id')
-    ->name('articles.show');
+    ->name('articoli.show');

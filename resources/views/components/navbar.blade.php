@@ -1,0 +1,1 @@
+<nav> <div> <a href="{{ route('homepage') }}">Pirati dei Caraibi</a>  <div> <ul> <li> <a href="{{ route('homepage') }}">Home</a> </li> <li> <a href="{{ route('articoli.index') }}">Tutti gli Articoli</a> </li> </ul> </div> </div> </nav>
